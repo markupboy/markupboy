@@ -5,14 +5,14 @@ This is the raw source to [markupboy.com](http://markupboy.com) built with [Astr
 For development:
 
 ```sh
-$ npm install
-$ npm run dev
+$ pnpm install
+$ pnpm run dev
 ```
 
 And then to build:
 
 ```sh
-$ npm run build
+$ pnpm run build
 ```
 
 Automatically deployed to S3 with GitHub Actions.
