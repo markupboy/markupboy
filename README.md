@@ -1,18 +1,3 @@
-This is the raw source to [markupboy.com](http://markupboy.com) built with [Astro](https://astro.build/).
+Hi, I'm Blake - CTO at [ScreenSteps](https://www.screensteps.com). I go by Markupoy here and pretty much everywhere else online.
 
-## Get this going
-
-For development:
-
-```sh
-$ pnpm install
-$ pnpm run dev
-```
-
-And then to build:
-
-```sh
-$ pnpm run build
-```
-
-Automatically deployed to S3 with GitHub Actions.
+My repos here contain a smattering of personal projects and hand-spun dev tools. For more information about me, be sure to check out my personal site at [blake-walters.com](https://blake-walters.com).
